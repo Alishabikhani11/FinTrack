@@ -1,0 +1,162 @@
+// export const transactionsData = [
+//   // 🔹 JANUARY
+//   { id: 1, date: "2026-01-01", amount: 3000, category: "Salary", type: "income" },
+//   { id: 2, date: "2026-01-02", amount: 400, category: "Food", type: "expense" },
+//   { id: 3, date: "2026-01-03", amount: 1200, category: "Rent", type: "expense" },
+//   { id: 4, date: "2026-01-05", amount: 300, category: "Transport", type: "expense" },
+//   { id: 5, date: "2026-01-07", amount: 700, category: "Shopping", type: "expense" },
+//   { id: 6, date: "2026-01-10", amount: 500, category: "Groceries", type: "expense" },
+//   { id: 7, date: "2026-01-12", amount: 1000, category: "Freelance", type: "income" },
+//   { id: 8, date: "2026-01-15", amount: 300, category: "Entertainment", type: "expense" },
+
+//   // 🔹 FEBRUARY
+//   { id: 9, date: "2026-02-01", amount: 3000, category: "Salary", type: "income" },
+//   { id: 10, date: "2026-02-02", amount: 450, category: "Food", type: "expense" },
+//   { id: 11, date: "2026-02-04", amount: 1200, category: "Rent", type: "expense" },
+//   { id: 12, date: "2026-02-06", amount: 350, category: "Transport", type: "expense" },
+//   { id: 13, date: "2026-02-08", amount: 900, category: "Shopping", type: "expense" },
+//   { id: 14, date: "2026-02-12", amount: 600, category: "Groceries", type: "expense" },
+//   { id: 15, date: "2026-02-14", amount: 1200, category: "Freelance", type: "income" },
+//   { id: 16, date: "2026-02-18", amount: 400, category: "Entertainment", type: "expense" },
+
+//   // 🔹 MARCH
+//   { id: 17, date: "2026-03-01", amount: 3000, category: "Salary", type: "income" },
+//   { id: 18, date: "2026-03-02", amount: 500, category: "Food", type: "expense" },
+//   { id: 19, date: "2026-03-04", amount: 1200, category: "Rent", type: "expense" },
+//   { id: 20, date: "2026-03-06", amount: 400, category: "Transport", type: "expense" },
+//   { id: 21, date: "2026-03-08", amount: 800, category: "Shopping", type: "expense" },
+//   { id: 22, date: "2026-03-10", amount: 650, category: "Groceries", type: "expense" },
+//   { id: 23, date: "2026-03-12", amount: 1500, category: "Freelance", type: "income" },
+//   { id: 24, date: "2026-03-15", amount: 350, category: "Entertainment", type: "expense" },
+//   { id: 25, date: "2026-03-18", amount: 250, category: "Health", type: "expense" },
+
+//   // 🔹 APRIL (your improved data)
+//   { id: 26, date: "2026-04-01", amount: 3000, category: "Salary", type: "income" },
+//   { id: 27, date: "2026-04-02", amount: 500, category: "Food", type: "expense" },
+//   { id: 28, date: "2026-04-03", amount: 800, category: "Shopping", type: "expense" },
+//   { id: 29, date: "2026-04-04", amount: 1500, category: "Freelance", type: "income" },
+//   { id: 30, date: "2026-04-05", amount: 300, category: "Transport", type: "expense" },
+//   { id: 31, date: "2026-04-06", amount: 1200, category: "Rent", type: "expense" },
+//   { id: 32, date: "2026-04-07", amount: 400, category: "Entertainment", type: "expense" },
+//   { id: 33, date: "2026-04-08", amount: 600, category: "Groceries", type: "expense" },
+//   { id: 34, date: "2026-04-09", amount: 250, category: "Health", type: "expense" },
+//   { id: 35, date: "2026-04-10", amount: 700, category: "Education", type: "expense" },
+//   { id: 36, date: "2026-04-11", amount: 350, category: "Subscriptions", type: "expense" },
+//   { id: 37, date: "2026-04-12", amount: 500, category: "Travel", type: "expense" },
+// ];
+// src/data/mockTransactions.js
+
+export const transactionsData  = [
+  // September 2025
+{ id: 56, type: "income", category: "Salary", amount: 48000, date: "2025-09-01", description: "Monthly salary" },
+{ id: 57, type: "expense", category: "Food", amount: 850, date: "2025-09-02", description: "Zomato lunch" },
+{ id: 58, type: "expense", category: "Transport", amount: 400, date: "2025-09-03", description: "Uber ride" },
+{ id: 59, type: "expense", category: "Shopping", amount: 3200, date: "2025-09-05", description: "Amazon order" },
+{ id: 60, type: "expense", category: "Bills", amount: 2200, date: "2025-09-07", description: "Electricity bill" },
+{ id: 61, type: "expense", category: "Entertainment", amount: 1500, date: "2025-09-10", description: "Movie night" },
+{ id: 62, type: "income", category: "Freelance", amount: 9000, date: "2025-09-12", description: "Client project" },
+{ id: 63, type: "expense", category: "Health", amount: 1200, date: "2025-09-15", description: "Medicines" },
+{ id: 64, type: "expense", category: "Food", amount: 950, date: "2025-09-18", description: "Dinner outside" },
+{ id: 65, type: "expense", category: "Travel", amount: 6000, date: "2025-09-20", description: "Weekend trip" },
+
+// October 2025
+{ id: 66, type: "income", category: "Salary", amount: 48000, date: "2025-10-01", description: "Monthly salary" },
+{ id: 67, type: "expense", category: "Food", amount: 900, date: "2025-10-02", description: "Zomato dinner" },
+{ id: 68, type: "expense", category: "Shopping", amount: 4500, date: "2025-10-04", description: "Festive shopping" },
+{ id: 69, type: "expense", category: "Bills", amount: 2500, date: "2025-10-06", description: "Electricity bill" },
+{ id: 70, type: "expense", category: "Transport", amount: 600, date: "2025-10-08", description: "Fuel" },
+{ id: 71, type: "expense", category: "Entertainment", amount: 2200, date: "2025-10-10", description: "Concert" },
+{ id: 72, type: "income", category: "Investments", amount: 10000, date: "2025-10-12", description: "Stock returns" },
+{ id: 73, type: "expense", category: "Health", amount: 1500, date: "2025-10-15", description: "Doctor visit" },
+{ id: 74, type: "expense", category: "Food", amount: 1100, date: "2025-10-18", description: "Restaurant" },
+{ id: 75, type: "expense", category: "Travel", amount: 7000, date: "2025-10-22", description: "Short trip" },
+
+// November 2025
+{ id: 76, type: "income", category: "Salary", amount: 50000, date: "2025-11-01", description: "Monthly salary" },
+{ id: 77, type: "expense", category: "Food", amount: 950, date: "2025-11-02", description: "Lunch order" },
+{ id: 78, type: "expense", category: "Shopping", amount: 5000, date: "2025-11-04", description: "Diwali shopping" },
+{ id: 79, type: "expense", category: "Bills", amount: 2600, date: "2025-11-06", description: "Electricity bill" },
+{ id: 80, type: "expense", category: "Transport", amount: 700, date: "2025-11-08", description: "Fuel" },
+{ id: 81, type: "expense", category: "Entertainment", amount: 2500, date: "2025-11-10", description: "Party" },
+{ id: 82, type: "income", category: "Freelance", amount: 11000, date: "2025-11-12", description: "Project payment" },
+{ id: 83, type: "expense", category: "Health", amount: 1800, date: "2025-11-15", description: "Medicines" },
+{ id: 84, type: "expense", category: "Food", amount: 1200, date: "2025-11-18", description: "Dinner outing" },
+{ id: 85, type: "expense", category: "Travel", amount: 8000, date: "2025-11-22", description: "Family trip" },
+
+// December 2025
+{ id: 86, type: "income", category: "Salary", amount: 50000, date: "2025-12-01", description: "Monthly salary" },
+{ id: 87, type: "expense", category: "Food", amount: 1000, date: "2025-12-02", description: "Zomato dinner" },
+{ id: 88, type: "expense", category: "Shopping", amount: 7000, date: "2025-12-05", description: "Christmas shopping" },
+{ id: 89, type: "expense", category: "Bills", amount: 2700, date: "2025-12-07", description: "Electricity bill" },
+{ id: 90, type: "expense", category: "Transport", amount: 800, date: "2025-12-09", description: "Fuel" },
+{ id: 91, type: "expense", category: "Entertainment", amount: 3000, date: "2025-12-12", description: "New Year party" },
+{ id: 92, type: "income", category: "Investments", amount: 15000, date: "2025-12-15", description: "Year-end returns" },
+{ id: 93, type: "expense", category: "Health", amount: 2000, date: "2025-12-18", description: "Checkup" },
+{ id: 94, type: "expense", category: "Food", amount: 1300, date: "2025-12-20", description: "Dinner outing" },
+{ id: 95, type: "expense", category: "Travel", amount: 9000, date: "2025-12-25", description: "Holiday trip" },
+  
+  // January 2026
+  { id: 1, type: "income", category: "Salary", amount: 50000, date: "2026-01-01", description: "Monthly salary" },
+  { id: 2, type: "expense", category: "Food", amount: 800, date: "2026-01-02", description: "Zomato lunch" },
+  { id: 3, type: "expense", category: "Transport", amount: 300, date: "2026-01-03", description: "Uber ride" },
+  { id: 4, type: "expense", category: "Shopping", amount: 3500, date: "2026-01-04", description: "Myntra order" },
+  { id: 5, type: "expense", category: "Travel", amount: 12000, date: "2026-01-05", description: "Goa trip - flight" },
+  { id: 6, type: "expense", category: "Food", amount: 1000, date: "2026-01-06", description: "Goa trip - hotel" },
+  { id: 7, type: "expense", category: "Food", amount: 1200, date: "2026-01-07", description: "Dinner at restaurant" },
+  { id: 8, type: "expense", category: "Entertainment", amount: 1500, date: "2026-01-08", description: "Movie tickets" },
+  { id: 9, type: "income", category: "Freelance", amount: 8000, date: "2026-01-09", description: "Project payment" },
+  { id: 10, type: "expense", category: "Bills", amount: 2500, date: "2026-01-10", description: "Electricity bill" },
+
+  // February 2026
+  { id: 11, type: "income", category: "Salary", amount: 50000, date: "2026-02-01", description: "Monthly salary" },
+  { id: 12, type: "expense", category: "Food", amount: 900, date: "2026-02-02", description: "Zomato dinner" },
+  { id: 13, type: "expense", category: "Shopping", amount: 4000, date: "2026-02-03", description: "Myntra order" },
+  { id: 14, type: "expense", category: "Shopping", amount: 10000, date: "2026-02-05", description: "Weekend getaway" },
+  { id: 15, type: "expense", category: "Entertainment", amount: 2000, date: "2026-02-06", description: "Concert tickets" },
+  { id: 16, type: "expense", category: "Health", amount: 1800, date: "2026-02-07", description: "Medicines" },
+  { id: 17, type: "income", category: "Investments", amount: 12000, date: "2026-02-08", description: "Stock dividends" },
+  { id: 18, type: "expense", category: "Bills", amount: 1200, date: "2026-02-09", description: "Water bill" },
+  { id: 19, type: "expense", category: "Transport", amount: 500, date: "2026-02-10", description: "Fuel" },
+  { id: 20, type: "expense", category: "Food", amount: 750, date: "2026-02-11", description: "Lunch at cafe" },
+
+  // March 2026
+  { id: 21, type: "income", category: "Salary", amount: 50000, date: "2026-03-01", description: "Monthly salary" },
+  { id: 22, type: "expense", category: "Food", amount: 950, date: "2026-03-02", description: "Zomato dinner" },
+  { id: 23, type: "expense", category: "Shopping", amount: 3200, date: "2026-03-03", description: "Myntra order" },
+  { id: 24, type: "expense", category: "Health", amount: 15000, date: "2026-03-04", description: "Goa trip - hotel & food" },
+  { id: 25, type: "expense", category: "Entertainment", amount: 1800, date: "2026-03-05", description: "Theater tickets" },
+  { id: 26, type: "expense", category: "Health", amount: 2000, date: "2026-03-06", description: "Doctor visit" },
+  { id: 27, type: "income", category: "Freelance", amount: 10000, date: "2026-03-07", description: "Website project payment" },
+  { id: 28, type: "expense", category: "Bills", amount: 2600, date: "2026-03-08", description: "Electricity bill" },
+  { id: 29, type: "expense", category: "Transport", amount: 600, date: "2026-03-09", description: "Uber rides" },
+  { id: 30, type: "expense", category: "Food", amount: 800, date: "2026-03-10", description: "Lunch with friends" },
+
+  // April 2026
+  { id: 31, type: "income", category: "Salary", amount: 50000, date: "2026-04-01", description: "Monthly salary" },
+  { id: 32, type: "expense", category: "Food", amount: 850, date: "2026-04-02", description: "Zomato breakfast" },
+  { id: 33, type: "expense", category: "Shopping", amount: 2800, date: "2026-04-03", description: "Myntra order" },
+  { id: 34, type: "expense", category: "Travel", amount: 7000, date: "2026-04-04", description: "Weekend Goa trip" },
+  { id: 35, type: "expense", category: "Entertainment", amount: 1400, date: "2026-04-05", description: "Gaming subscription" },
+  { id: 36, type: "expense", category: "Health", amount: 1500, date: "2026-04-06", description: "Gym membership" },
+  { id: 37, type: "income", category: "Freelance", amount: 12000, date: "2026-04-07", description: "Design project payment" },
+  { id: 38, type: "expense", category: "Bills", amount: 1200, date: "2026-04-08", description: "Internet bill" },
+  { id: 39, type: "expense", category: "Transport", amount: 4000, date: "2026-04-09", description: "Bus fare" },
+  { id: 40, type: "expense", category: "Food", amount: 950, date: "2026-04-10", description: "Dinner at Zomato" },
+
+  // Extra sample transactions to make it more realistic
+  { id: 41, type: "expense", category: "Shopping", amount: 3200, date: "2026-01-12", description: "Amazon order" },
+  { id: 42, type: "expense", category: "Food", amount: 1200, date: "2026-02-14", description: "Zomato order" },
+  { id: 43, type: "expense", category: "Travel", amount: 8000, date: "2026-03-15", description: "Train trip to city" },
+  { id: 44, type: "expense", category: "Entertainment", amount: 1800, date: "2026-04-16", description: "Concert tickets" },
+  { id: 45, type: "income", category: "Gift", amount: 5000, date: "2026-02-20", description: "Birthday gift money" },
+  { id: 46, type: "expense", category: "Health", amount: 1800, date: "2026-01-22", description: "Medicines" },
+  { id: 47, type: "expense", category: "Bills", amount: 1300, date: "2026-03-23", description: "Water bill" },
+  { id: 48, type: "expense", category: "Food", amount: 950, date: "2026-04-24", description: "Lunch at cafe" },
+  { id: 49, type: "expense", category: "Shopping", amount: 4000, date: "2026-02-25", description: "Myntra order" },
+  { id: 50, type: "expense", category: "Travel", amount: 5000, date: "2026-03-26", description: "Weekend trip" },
+  { id: 51, type: "income", category: "Investments", amount: 10000, date: "2026-04-27", description: "Dividends" },
+  { id: 52, type: "expense", category: "Transport", amount: 5000, date: "2026-01-28", description: "Uber ride" },
+  { id: 53, type: "expense", category: "Food", amount: 1200, date: "2026-02-29", description: "Zomato lunch" },
+  { id: 54, type: "expense", category: "Shopping", amount: 3500, date: "2026-03-30", description: "Flipkart order" },
+  { id: 55, type: "expense", category: "Travel", amount: 6000, date: "2026-04-30", description: "Goa weekend trip" }
+];
